@@ -16,7 +16,7 @@ A minimal backend server with two JSON endpoints, demonstrating the basic HTTP r
 **Run locally**
 ```bash
 pip install -r requirements.txt
-uvicorn app:app --reload
+uvicorn api_endpoint:app --reload
 ```
 
 Server runs at `http://127.0.0.1:8000`
